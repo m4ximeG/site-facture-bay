@@ -1,0 +1,20 @@
+{
+  "install": {
+    "include": [
+      "^package\\.json$",
+      "^\\.env$"
+    ]
+  },
+  "restart": {
+    "exclude": [
+      "^public/",
+      "^data\\.json$",
+      "^sessions/",
+      "^\\.gitignore$"
+    ],
+    "include": [
+      "\\.js$"
+    ]
+  },
+  "throttle": 900
+}
